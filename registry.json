@@ -1,11 +1,17 @@
 {
-  "generated_at": "2026-08-31T15:40:16Z",
+  "generated_at": "2026-09-10T02:06:55Z",
   "skills": [
     {
       "name": "agent-orchestration",
       "description": "Route bounded work to the lowest-cost capable subagent when the saving justifies coordination, while the primary agent retains discussion, decomposition, integration, review, and final accountability.",
       "path": "skills/agent-orchestration",
       "updated": "2026-08-31"
+    },
+    {
+      "name": "clear-explanation",
+      "description": "Use when the user asks to explain, define, clarify, compare, review, or recommend something, in any language and at any question length, including short follow-ups such as \"คืออะไร\", \"คำนี้หมายถึงอะไร\", \"ทำไม\", and \"ต่างกันอย่างไร\". Not needed for simple acknowledgments, raw data, or code-only output.",
+      "path": "skills/clear-explanation",
+      "updated": "2026-09-10"
     },
     {
       "name": "commit",

@@ -175,6 +175,13 @@ residual-risk note on force-pushed-away objects (see git-identity entries below)
   before the accepted version landed. Carries the specific corrections as a before/after table,
   plus the conversational rules that came out of the same session: report edits as a two-column
   diff, correct yourself in one line, lead with the finding that changes what the reader does.
+- 2026-09-10 — **clear-explanation added (AIS-030).** New skill for explain / define / compare /
+  recommend questions. Recipe form: answer first, its reason, at most three one-sentence bullets,
+  one condition, then stop — no closing recap. Size caps by question type; Thai sentence
+  structure with technical terms kept in English (overlaps thai-writing-style on that rule; the
+  scope here is answer shape). Replaces a 1,500-word judgment-style draft. Subagent before/after
+  tests: definition 972→178 chars, comparison 1,279→411; no recap or translated terms after the
+  refactor. Note in harness/notes/AIS-030.md.
 
 ## Archived groups
 

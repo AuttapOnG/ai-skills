@@ -132,6 +132,13 @@
       "group": "phase-4",
       "title": "thai-writing-style skill: Thai technical writing that keeps jargon in English (ไทยไม่แปลศัพท์). Plain spoken Thai sentence structure; product/technical names stay in original English; never coin a Thai substitute for an established term. Also covers: simple wording is not vague wording, name things by their address, before/after table when reporting edits, one-line corrections, lead with the finding that changes what the reader does. Derived from a real review session where three successive drafts were rejected before the style was named.",
       "status": "done"
+    },
+    {
+      "id": "AIS-030",
+      "phase": 4,
+      "group": "phase-4",
+      "title": "clear-explanation skill: answer-first explanations for developer readers. Recipe form (answer → reason → at most three one-sentence bullets → condition, then stop; no closing recap), size caps by question type (definition 1–3 sentences, why ≤3 bullets, comparison recommendation-first), Thai sentence structure with technical terms kept in English. Replaces a 1,500-word judgment-style draft that still produced four-paragraph definitions and unrequested alternatives. Subagent before/after tests: definition 972→178 chars, comparison 1,279→411; no closing recap or translated terms after the refactor.",
+      "status": "done"
     }
   ]
 }
