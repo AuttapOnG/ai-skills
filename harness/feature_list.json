@@ -139,6 +139,20 @@
       "group": "phase-4",
       "title": "clear-explanation skill: answer-first explanations for developer readers. Recipe form (answer → reason → at most three one-sentence bullets → condition, then stop; no closing recap), size caps by question type (definition 1–3 sentences, why ≤3 bullets, comparison recommendation-first), Thai sentence structure with technical terms kept in English. Replaces a 1,500-word judgment-style draft that still produced four-paragraph definitions and unrequested alternatives. Subagent before/after tests: definition 972→178 chars, comparison 1,279→411; no closing recap or translated terms after the refactor.",
       "status": "done"
+    },
+    {
+      "id": "AIS-031",
+      "phase": 4,
+      "group": "phase-4",
+      "title": "html-doc skill: review-style HTML documents for people to read and decide on. Answer card and tiles on the first screen, finding headings, tables and cards instead of paragraphs, lean rules, a self-contained template (template.md), headless render check, and a cold read by a fresh same-tier agent repeated until nothing new.",
+      "status": "done"
+    },
+    {
+      "id": "AIS-032",
+      "phase": 4,
+      "group": "phase-4",
+      "title": "architecture-review skill: running design work with the user. Hands off until the discussion ends, options with one recommendation, decisions recorded as they are made (work-control memory, proposed ADRs), documents via html-doc with a same-tier cold reviewer on every revision, honest hand-over.",
+      "status": "done"
     }
   ]
 }

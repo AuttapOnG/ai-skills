@@ -1,11 +1,17 @@
 {
-  "generated_at": "2026-09-10T02:06:55Z",
+  "generated_at": "2026-12-02T01:18:48Z",
   "skills": [
     {
       "name": "agent-orchestration",
       "description": "Route bounded work to the lowest-cost capable subagent when the saving justifies coordination, while the primary agent retains discussion, decomposition, integration, review, and final accountability.",
       "path": "skills/agent-orchestration",
       "updated": "2026-08-31"
+    },
+    {
+      "name": "architecture-review",
+      "description": "Run design work with the user (architecture, pipeline or platform design, a plan to change how something is built) from first discussion to a document the team can act on, with a same-tier cold reviewer on every revision and nothing executed until the discussion ends. Use when the user starts or continues a design discussion (\"ขอไอเดีย\", \"คุยกันหน่อย\", \"design\", \"ออกแบบ\", \"rethink X\"), asks for a design review or plan, or says \"/architecture-review\". Not for writing code, and not for a quick factual question.",
+      "path": "skills/architecture-review",
+      "updated": "2026-12-02"
     },
     {
       "name": "clear-explanation",
@@ -36,6 +42,12 @@
       "description": "Compact the current conversation into a self-contained handoff document a fresh agent can resume from — state, decisions with reasons, pointers to artifacts instead of duplicated content, suggested skills, and a redaction pass. Use when the user wants to end a session, move work to another agent or tool, or says \"write a handoff\", \"summarize for the next session\", \"prepare a context handover\".",
       "path": "skills/handoff",
       "updated": "2026-07-23"
+    },
+    {
+      "name": "html-doc",
+      "description": "Write an HTML report or page for people to read, especially a review-style document they will decide on (plan, design review, proposal, decision write-up, status), with the answer on the first screen, then a cold-read review by a fresh agent before it goes out. Use when the user wants a document, write-up, plan or review page for others, says \"/html-doc\", \"ทำเอกสาร\" or \"ทำ html สรุป\". Not for slide decks, and not for Markdown files that live in a repo (ADRs, specs, notes).",
+      "path": "skills/html-doc",
+      "updated": "2026-12-02"
     },
     {
       "name": "init-harness",
