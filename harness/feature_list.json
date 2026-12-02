@@ -153,6 +153,13 @@
       "group": "phase-4",
       "title": "architecture-review skill: running design work with the user. Hands off until the discussion ends, options with one recommendation, decisions recorded as they are made (work-control memory, proposed ADRs), documents via html-doc with a same-tier cold reviewer on every revision, honest hand-over.",
       "status": "done"
+    },
+    {
+      "id": "AIS-033",
+      "phase": 4,
+      "group": "phase-4",
+      "title": "agent-orchestration skill (tracking backfill): route bounded work to the lowest-cost capable subagent when the saving justifies the coordination, while the primary agent keeps discussion, decomposition, integration, review and final accountability. Landed in e22904b (2026-08-31) without a harness entry; recorded here so the skill/harness parity check is quiet.",
+      "status": "done"
     }
   ]
 }
