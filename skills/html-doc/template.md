@@ -15,7 +15,7 @@ Copy the HTML below into a new file (for example `reports/<name>.html`), keep it
    TYPE Geist + Geist Mono
    LAYOUT sticky nav; headline left, answer card right; stat tiles; sections of tables and cards */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#141517);--soft:light-dark(#f4f5f7,#1c1e21);--ink:light-dark(#111214,#ececee);--mute:light-dark(#5a5e66,#a3a6ad);--line:light-dark(#e1e3e7,#33363b);--card:light-dark(#ffffff,#1a1c1f);--ok:light-dark(#0b6b3a,#5fd394);--okbg:light-dark(#e6f4ec,#13301f);--warn:light-dark(#8a5300,#f0b860);--warnbg:light-dark(#fff4dc,#33270f);--acc:light-dark(#b33800,#ff8a50);--accbg:light-dark(#fff1ea,#33200f)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-theme=light]{color-scheme:light !important}:root[data-theme=dark]{color-scheme:dark !important}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip}
 .pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
@@ -146,7 +146,7 @@ tr.rem td{color:var(--mute)}
   const order=['light','dark','auto'];
   let mode='light';
   try{mode=localStorage.getItem('theme')||'light'}catch(e){}
-  const apply=()=>{if(mode==='auto')root.removeAttribute('data-theme');else root.setAttribute('data-theme',mode);btn.textContent='Theme: '+mode};
+  const apply=()=>{if(mode==='auto'){root.removeAttribute('data-theme');root.style.removeProperty('color-scheme')}else{root.setAttribute('data-theme',mode);root.style.setProperty('color-scheme',mode,'important')}btn.textContent='Theme: '+mode};
   apply();
   btn.addEventListener('click',()=>{mode=order[(order.indexOf(mode)+1)%3];try{localStorage.setItem('theme',mode)}catch(e){}apply()});
 }
