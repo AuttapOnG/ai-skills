@@ -30,6 +30,7 @@ Chips: `ok` decided, `open` undecided, `chg` changed, `same`, `rem` removed. A g
 - Lean: each section carries only what its reader needs to follow the story: one point, one visual, a few lines. Everything else goes into folded evidence (`<details>`) or is left out. Do not add rows, cards, notes or sections nobody asked for; propose them in one line instead.
 - No made-up numbers or example values in the final page: use real tags, names, paths. Keep code references (`file:line`) in working notes, not on the page.
 - Name what a statement covers: "today" vs the new rule, "for the pilot", "DEV only".
+- Keep the template's theme switch as it is: `color-scheme … !important` in the CSS and `style.setProperty('color-scheme', mode, 'important')` in the script. Some hosts that embed the page force its `color-scheme` to their own theme (for example the Claude app's artifact pane); there a switch that only sets `data-theme` changes its label but not the colours. Before publishing, `grep -c 'color-scheme:light !important' <file>` must print 1.
 - Light theme by default, with the theme switch. Web fonts load without blocking (`media="print" onload`), already in the template: behind a slow or blocking proxy a blocking stylesheet leaves the page blank.
 - Code blocks wrap (`pre-wrap`); put long comments below the block, not inside it.
 
